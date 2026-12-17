@@ -81,9 +81,11 @@ const sections = [
     "id": "decisions",
     "title": "Understand how content decisions work",
     "paragraphs": [
-      "Wano may remove content, restrict access or features, or suspend accounts when content or behavior violates its rules. Serious violations may lead to immediate action.",
-      "Context matters. Language, cultural meaning, consent, public interest, and the risk of harm can affect a decision. Being reported does not by itself establish that someone broke a rule.",
-      "To report content or an account, use the reporting option in the app. You can also block accounts you do not want to interact with."
+      "Wano may remove content, restrict access or features, or suspend accounts when content or behavior violates its rules.",
+      "Context matters. Language, cultural meaning, consent, public interest, and the risk of harm can affect a decision. Being reported does not by itself establish that someone broke a rule, and a Wano team member, not the number of reports, decides.",
+      "What usually happens, step by step: a warning that tells you which rule was broken; then a limit, when for a set time you can’t post, comment or message (you can still report, block, delete your own posts and appeal); then a suspension, when your account and posts are hidden; then a ban for repeated or serious breaches.",
+      "Serious harm, such as threats of violence or sexual content involving anyone under 18, can lead straight to suspension or a ban. Where the law requires, we report it to the authorities and keep the evidence.",
+      "To report content, an account, a message, a group or a request, use the reporting option in the app. You can also block accounts you do not want to interact with. We never tell the person who reported them."
     ]
   },
   {
@@ -96,6 +98,35 @@ const sections = [
       "Joining, posting, applying, earning a badge, or reaching a follower milestone does not guarantee promotion, audience growth, a partnership, or payment. Opportunities depend on campaign needs and available budget.",
       "Any paid collaboration, deliverables, and payment terms are agreed separately before work begins. Those agreed terms govern the work and payment."
     ]
+  },
+  {
+    "id": "messages-groups",
+    "title": "Messages and groups",
+    "paragraphs": [
+      "Messages and groups are for people 18 and older with a known date of birth. Everything in these guidelines applies to messages, voice notes and groups.",
+      "Never ask anyone for money, mobile money, airtime, loans, “investments”, fees for jobs or visas, or prize claims. These are the most common scams. Messages like this are shown with a warning, and repeated ones get the sender muted and reviewed.",
+      "Don’t share other people’s phone numbers or private details. New group members can’t post links or phone numbers for their first 24 hours.",
+      "Group admins choose who joins, and by default they approve each person. Admins are expected to keep their group within these guidelines: remove scammers, delete harmful messages and report serious problems to Wano.",
+      "Only add people to a group if they would want to be there. People choose who may add them."
+    ]
+  },
+  {
+    "id": "show-me",
+    "title": "Show me requests",
+    "paragraphs": [
+      "Show me lets people ask creators to film places and moments, like a market at sunrise, a street back home or a family recipe. Ask about places, events, food, culture and everyday life.",
+      "Never ask for someone’s home or address, their body, private moments, or people who haven’t agreed to be filmed.",
+      "Creators: film in public places and respect the people around you. Ask before filming someone up close, and never film children in a way that shows where they live or go to school.",
+      "Requests that break these rules are removed, and so are answers."
+    ]
+  },
+  {
+    "id": "teens",
+    "title": "Protecting teens",
+    "paragraphs": [
+      "People aged 13 to 17 are welcome on Wano. To keep them safe, messages, groups and filming Show me requests are off for teen accounts, and adults cannot add teens to groups.",
+      "Never try to get around these protections, for example by asking a teen to move to another app or to share contact details. We treat this as a serious breach."
+    ]
   }
 ]
 
@@ -104,10 +135,10 @@ export default function CommunityGuidelinesPage() {
     <section className={s.page}>
       <div className={`container ${s.narrow}`}>
         <h1 className={s.h1}>Wano Community Guidelines</h1>
-        <p className={s.text}>Effective November 26, 2026</p>
+        <p className={s.text}>Effective December 17, 2026</p>
         <p className={s.lead}><strong>Your stories. Our shared community.</strong></p>
         <p className={s.text}>Wano brings together people, cultures, and perspectives across Africa, the diaspora, and beyond. Share your creativity, express yourself, and help build a community where people feel safe and respected.</p>
-        <p className={s.text}>These guidelines apply to videos, photos, sounds, profiles, comments, and messages. They apply to everyone, including creators, businesses, advertisers, and Wano’s own channels.</p>
+        <p className={s.text}>These guidelines apply to videos, photos, sounds, profiles, comments, messages, groups, and Show me requests. They apply to everyone, including creators, businesses, advertisers, and Wano’s own channels.</p>
         <nav className={s.toc} aria-label="Guidelines sections">
           {sections.map(section => <a className={s.tab} key={section.id} href={`#${section.id}`}>{section.title}</a>)}
         </nav>
@@ -115,7 +146,7 @@ export default function CommunityGuidelinesPage() {
           <section key={section.id} aria-labelledby={section.id}>
             <h2 id={section.id} className={s.h2} style={{ scrollMarginTop: 110 }}>{index + 1}. {section.title}</h2>
             {section.paragraphs.map(paragraph => <p className={s.text} key={paragraph}>{paragraph}</p>)}
-            {section.id === 'decisions' && <p className={s.text}>If you believe Wano made a mistake, contact us through the <Link href="/help">Help Centre</Link> or <Link href="/contact">Contact page</Link>. Include your Wano username, the affected content or decision, and why you believe it should be reviewed. Never send your password or sign-in codes.</p>}
+            {section.id === 'decisions' && <p className={s.text}>If you believe Wano made a mistake, you can appeal each decision once from the notice in the app, or through the <Link href="/help">Help Centre</Link> or <Link href="/contact">Contact page</Link>. Include your Wano username, the affected content or decision, and why you believe it should be reviewed. Never send your password or sign-in codes.</p>}
           </section>
         ))}
         <h2 className={s.h2}>Before you post</h2>

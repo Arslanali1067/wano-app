@@ -280,7 +280,7 @@
 }
 .appPhone {
   width: 100%;
-  aspect-ratio: 9 / 18.6;
+  aspect-ratio: 600 / 1168;
   border-radius: 40px;
   border: 10px solid #26262b;
   overflow: hidden;
@@ -290,7 +290,7 @@
 .appPhone img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: top;
   display: block;
 }

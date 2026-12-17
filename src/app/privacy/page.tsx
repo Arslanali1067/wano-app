@@ -1,206 +1,183 @@
-
 import type { Metadata } from 'next'
+import { LegalPage, type LegalSection } from '@/components/LegalText'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy',
-  description:
-    'Read the WANO Privacy Policy to understand how we collect, protect, and use your personal information.',
+  title: "Privacy Policy",
+  description: "Read the WANO Privacy Policy to understand how we collect, protect, and use your personal information, including Find friends, Groups, Show me and update emails.",
   alternates: {
-    canonical: '/privacy',
+    canonical: "/privacy",
   },
 }
 
+const intro: string[] = [
+  "Wano (\"we\", \"our\", \"us\") is a global short-video platform rooted in African culture, connecting Africa, the diaspora and communities worldwide. This policy explains what information we collect when you use the Wano app, website and services, how we use it, who we share it with, and the choices you have.",
+  "We do not sell your personal data."
+]
+
+const sections: LegalSection[] = [
+  {
+    "title": "Information you give us",
+    "blocks": [
+      {
+        "ul": [
+          "**Account details:** your name or username, email address or phone number, date of birth, and password (stored only in a scrambled form we cannot read).",
+          "**Profile:** profile photo, bio, the area or home town you choose, and links you add.",
+          "**What you post and send:** videos, photos, sounds, captions, comments, replies, quick posts, messages and voice notes, group messages, Show me requests, reports and appeals.",
+          "**Things you send us:** support requests, film submissions, partnership or creator applications, and newsletter sign-ups."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Information collected when you use Wano",
+    "blocks": [
+      {
+        "ul": [
+          "**Device and app information:** device model, operating system, app version, language, IP address, and crash and speed reports (for example how long videos take to start).",
+          "**Activity:** what you watch, like, follow, share and search for, when you open the app, and how you use features. We use this to run your feed and to keep Wano working well.",
+          "**Approximate location:** your country and region, worked out from your IP address or the area you pick. We do not collect precise GPS location.",
+          "**Push notification tokens**, so we can send the notifications you allow."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Find friends and your contacts",
+    "blocks": [
+      {
+        "p": "Find friends is optional. It only runs when you tap \"Find my friends\" and your phone gives permission."
+      },
+      {
+        "ul": [
+          "On your phone, each contact's phone number is turned into a scrambled code (a one-way hash). Only these codes are sent to Wano. Names, email addresses, photos and other contact details never leave your phone.",
+          "We compare the codes with the scrambled codes of Wano accounts that allow being found by phone number, and show you the matches. We do not store the codes you send.",
+          "You can stop other people finding you this way at any time in Settings.",
+          "If you invite someone, the invite is sent from your phone (for example through WhatsApp or SMS). We don't message your contacts."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Show me requests",
+    "blocks": [
+      {
+        "p": "When you ask a creator or a place to \"Show me\" something, we store your request, the place you chose, and who asked or added \"Me too\". Creators see the request and how many people want it. Your name and city appear next to an answer only if you allow it and you are 16 or older; we never show anything closer than a city."
+      }
+    ]
+  },
+  {
+    "title": "Groups",
+    "blocks": [
+      {
+        "p": "Group messages, voice notes and shared posts are stored so members can read them. Members see your Wano name and photo, never your phone number or email. Group admins see join requests, including how long the person has been on Wano and how many posts they have. Messages that our safety checks flag, and messages that are reported, may be reviewed by Wano staff."
+      }
+    ]
+  },
+  {
+    "title": "How we use information",
+    "blocks": [
+      {
+        "ul": [
+          "To create and run your account, and to show and recommend content.",
+          "To make posting, messaging, groups, Show me, Find friends, challenges, points and other features work.",
+          "To keep Wano safe: to check posts, pictures and messages for nudity, scams, spam and other breaches of our rules (partly with automated tools that run on our own servers), to handle reports and appeals, and to protect against fraud and misuse.",
+          "To protect children and teens: some features are switched off for teen accounts (see section 10).",
+          "To fix problems and improve speed and quality.",
+          "To contact you about your account (for example sign-in codes, safety notices and decisions about your account).",
+          "To send you occasional emails or notifications about what's new on Wano. Every update email has an unsubscribe link, and you can turn notifications off in Settings. Sign-in codes and account notices are still sent after you unsubscribe from updates."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Who we share information with",
+    "blocks": [
+      {
+        "ul": [
+          "**Other people on Wano:** whatever you post publicly, your profile, and things you share in groups or with Show me, as described above. Public posts can also appear on our website and in links you share.",
+          "**Service providers** that help us run Wano, such as hosting and storage, video delivery, email delivery, push notifications and content recommendations. They may only use the information to provide their service to us.",
+          "**Law enforcement or regulators,** when the law requires it, or to protect someone from serious harm. We preserve evidence when we suspect child exploitation and report it where the law requires."
+        ]
+      },
+      {
+        "p": "We never share your private messages publicly."
+      }
+    ]
+  },
+  {
+    "title": "How long we keep information",
+    "blocks": [
+      {
+        "ul": [
+          "Your account and posts are kept until you delete them or your account.",
+          "Private messages you delete are removed from view; we keep a private copy for up to 30 days so reports can be handled, then delete it.",
+          "Information about suspended accounts may be kept longer when we need it as evidence of serious harm.",
+          "Contact codes from Find friends are not stored."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Your choices and rights",
+    "blocks": [
+      {
+        "p": "You can:"
+      },
+      {
+        "ul": [
+          "edit your profile, delete posts, and delete your account and its data from your Profile in the app;",
+          "choose whether people can find you by phone number, who can add you to groups, and whether you take Show me requests;",
+          "unsubscribe from update emails and turn off notifications;",
+          "block and report people."
+        ]
+      },
+      {
+        "p": "Depending on where you live (for example under Uganda's Data Protection and Privacy Act, Kenya's Data Protection Act, Nigeria's Data Protection Act, the UK GDPR or the EU GDPR), you may also have the right to access, correct, delete or move your data, to object to or limit some uses, and to withdraw consent. Email [privacy@wanoafrica.com](mailto:privacy@wanoafrica.com) and we will respond within the time the law requires. You can also complain to your local data protection authority."
+      }
+    ]
+  },
+  {
+    "title": "Children and teens",
+    "blocks": [
+      {
+        "p": "Wano is not for children under 13, and we delete accounts we learn belong to someone under 13. For teen accounts (13 to 17), messages, groups and filming Show me requests are switched off, adults cannot add teens to groups, and we never show the name, face or posts of anyone under 16 on public web pages. Some features need a known date of birth."
+      }
+    ]
+  },
+  {
+    "title": "Security",
+    "blocks": [
+      {
+        "p": "We use encryption in transit and other technical and organizational safeguards. No system is completely secure, so please keep your sign-in details private. Wano will never ask for your password or a sign-in code."
+      }
+    ]
+  },
+  {
+    "title": "International transfers",
+    "blocks": [
+      {
+        "p": "Wano is used around the world, so your information may be processed in countries other than yours, where we or our service providers operate. We protect it as this policy describes wherever it is processed."
+      }
+    ]
+  },
+  {
+    "title": "Changes to this policy",
+    "blocks": [
+      {
+        "p": "We will update the date at the top when this policy changes, and tell you in the app or by email about important changes."
+      }
+    ]
+  },
+  {
+    "title": "Contact us",
+    "blocks": [
+      {
+        "p": "Questions about privacy or your data: [privacy@wanoafrica.com](mailto:privacy@wanoafrica.com)"
+      }
+    ]
+  }
+]
+
 export default function PrivacyPage() {
-  return (
-    <>
-      {/* Page header (same style as Contact) */}
-      <section className="section padding-section">
-        <div className="container" style={{ textAlign: 'center' }}>
-          <h1>Privacy Policy</h1>
-          <p style={{ marginTop: 8, fontSize: 14, opacity: 0.8 }}>
-            Last updated: February 2026
-          </p>
-        </div>
-      </section>
-
-      {/* Privacy policy content */}
-      <section className="section padding-section" style={{ marginBottom: 150 }}>
-        <div
-          className="container"
-          style={{
-            maxWidth: 800,
-            margin: '0 auto',
-            lineHeight: 1.6,
-          }}
-        >
-          <p style={{ marginBottom: 16 }}>
-            Wano (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is a global short-form video
-            platform rooted in Afrocentric culture, connecting Africa, the Diaspora
-            and communities worldwide. Your privacy is important to us, and this Privacy Policy
-            explains how we collect, use, and protect your information when you use the Wano app and
-            services.
-          </p>
-          <p style={{ marginBottom: 24 }}>
-            By using Wano, you agree to the practices described in this policy.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>1. Information We Collect</h3>
-          <p style={{ marginBottom: 16 }}>
-            We collect information to provide, improve, and protect our platform.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 16, fontWeight: 600 }}>Information You Provide</h3>
-          <p style={{ marginBottom: 8 }}>
-            When you create an account or use Wano, you may provide:
-          </p>
-          <ul
-            style={{
-              marginTop: 0,
-              marginBottom: 16,
-              paddingLeft: '1.2em',
-              color: 'var(--text-secondary)',
-            }}
-          >
-            <li style={{ padding: '4px 0' }}>Name or username</li>
-            <li style={{ padding: '4px 0' }}>Email address or phone number</li>
-            <li style={{ padding: '4px 0' }}>Profile photo and bio</li>
-            <li style={{ padding: '4px 0' }}>Videos, photos, captions, comments, and messages</li>
-            <li style={{ padding: '4px 0' }}>Any information you submit through forms or support requests</li>
-          </ul>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 16, fontWeight: 600 }}>Information Collected Automatically</h3>
-          <p style={{ marginBottom: 8 }}>When you use Wano, we may collect:</p>
-          <ul
-            style={{
-              marginTop: 0,
-              marginBottom: 16,
-              paddingLeft: '1.2em',
-              color: 'var(--text-secondary)',
-            }}
-          >
-            <li style={{ padding: '4px 0' }}>Device information (model, operating system, IP address)</li>
-            <li style={{ padding: '4px 0' }}>App usage and interaction data</li>
-            <li style={{ padding: '4px 0' }}>Log files and crash reports</li>
-            <li style={{ padding: '4px 0' }}>
-              Location (approximate, based on IP — not precise GPS unless you allow it explicitly)
-            </li>
-          </ul>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 16, fontWeight: 600 }}>Information from Third Parties</h3>
-          <p style={{ marginBottom: 24 }}>
-            If you sign in using a third-party service (like Google or Apple), we may receive basic
-            profile information from them.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>2. How We Use Your Information</h3>
-          <p style={{ marginBottom: 8 }}>We use your information to:</p>
-          <ul
-            style={{
-              marginTop: 0,
-              marginBottom: 16,
-              paddingLeft: '1.2em',
-              color: 'var(--text-secondary)',
-            }}
-          >
-            <li style={{ padding: '4px 0' }}>Create and manage your account</li>
-            <li style={{ padding: '4px 0' }}>Deliver and personalize content</li>
-            <li style={{ padding: '4px 0' }}>Enable posting, messaging, and community features</li>
-            <li style={{ padding: '4px 0' }}>Improve and optimize the Wano platform</li>
-            <li style={{ padding: '4px 0' }}>Provide customer support</li>
-            <li style={{ padding: '4px 0' }}>Communicate updates and important notices</li>
-            <li style={{ padding: '4px 0' }}>Protect against fraud, abuse, and security threats</li>
-          </ul>
-          <p style={{ marginBottom: 24 }}>We do not sell your personal data.</p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>3. How Your Content Is Used</h3>
-          <p style={{ marginBottom: 8 }}>When you upload videos, photos, or other content:</p>
-          <ul
-            style={{
-              marginTop: 0,
-              marginBottom: 16,
-              paddingLeft: '1.2em',
-              color: 'var(--text-secondary)',
-            }}
-          >
-            <li style={{ padding: '4px 0' }}>You keep ownership of your content.</li>
-            <li style={{ padding: '4px 0' }}>
-              You give Wano permission to display, distribute, and promote it within the app and on
-              our platform.
-            </li>
-          </ul>
-          <p style={{ marginBottom: 24 }}>
-            This allows us to show your content to other users and help you reach a wider audience.
-            You can delete your content at any time.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>4. Sharing of Information</h3>
-          <p style={{ marginBottom: 8 }}>We may share limited information with:</p>
-          <ul
-            style={{
-              marginTop: 0,
-              marginBottom: 16,
-              paddingLeft: '1.2em',
-              color: 'var(--text-secondary)',
-            }}
-          >
-            <li style={{ padding: '4px 0' }}>
-              Service providers who help run the app (hosting, analytics, email, etc.).
-            </li>
-            <li style={{ padding: '4px 0' }}>Law enforcement if required by law.</li>
-            <li style={{ padding: '4px 0' }}>Partners only when necessary for platform functionality.</li>
-          </ul>
-          <p style={{ marginBottom: 24 }}>We never share your private messages publicly.</p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>5. Data Security</h3>
-          <p style={{ marginBottom: 24 }}>
-            We use technical and organizational safeguards to protect your data. While no system is
-            100% secure, we work hard to protect your information from unauthorized access, loss, or
-            misuse.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>6. Your Rights</h3>
-          <p style={{ marginBottom: 8 }}>Depending on where you live, you may have the right to:</p>
-          <ul
-            style={{
-              marginTop: 0,
-              marginBottom: 16,
-              paddingLeft: '1.2em',
-              color: 'var(--text-secondary)',
-            }}
-          >
-            <li style={{ padding: '4px 0' }}>Access your personal data</li>
-            <li style={{ padding: '4px 0' }}>Request corrections</li>
-            <li style={{ padding: '4px 0' }}>Delete your account and data</li>
-            <li style={{ padding: '4px 0' }}>Withdraw consent</li>
-          </ul>
-          <p style={{ marginBottom: 24 }}>You can request this by contacting us.</p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>7. Children&apos;s Privacy</h3>
-          <p style={{ marginBottom: 24 }}>
-            Wano is not intended for users under 13. We do not knowingly collect data from
-            children. If we learn that we have, we will delete it.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>8. International Users</h3>
-          <p style={{ marginBottom: 24 }}>
-            Wano is a global platform. By using it, you agree that your data may be processed and
-            stored in different countries where our servers and partners operate.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>9. Changes to This Policy</h3>
-          <p style={{ marginBottom: 24 }}>
-            We may update this Privacy Policy from time to time. When we do, we will update the
-            &quot;Last updated&quot; date and notify users if required.
-          </p>
-
-          <h3 style={{ marginTop: 24, marginBottom: 8, fontSize: 18, fontWeight: 600 }}>10. Contact Us</h3>
-          <p style={{ marginBottom: 0 }}>
-            If you have questions about this Privacy Policy or your data, contact us at:{' '}
-            <a href="mailto:privacy@wanoafrica.com">privacy@wanoafrica.com</a>.
-          </p>
-        </div>
-      </section>
-    </>
-  )
+  return <LegalPage title="Privacy Policy" updated="Last updated: December 17, 2026" intro={intro} sections={sections} />
 }
-
