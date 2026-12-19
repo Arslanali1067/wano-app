@@ -28,6 +28,12 @@ const nextConfig = {
       // A Wano TV share link carries the title's id; /tv/<slug> stays this site's page.
       { source: "/tv/:id([0-9a-f]{24})", destination: `${API}/tv/:id?via=site` },
       { source: "/app", destination: `${API}/app?via=site` },
+      // Find friends invite links, group invite links and "Show me" question links
+      // (the app shares them as wanoafrica.com/...): served by the server's pages too.
+      { source: "/invite/:code", destination: `${API}/invite/:code?via=site` },
+      { source: "/g/:code", destination: `${API}/g/:code?via=site` },
+      { source: "/ask/:rid", destination: `${API}/ask/:rid?via=site` },
+      { source: "/ask/:rid/vote", destination: `${API}/ask/:rid/vote` },
     ];
   },
   async headers() {
