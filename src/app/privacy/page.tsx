@@ -3,7 +3,7 @@ import { LegalPage, type LegalSection } from '@/components/LegalText'
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Read the WANO Privacy Policy to understand how we collect, protect, and use your personal information, including Find friends, Groups, Show me and update emails.",
+  description: "Read the WANO Privacy Policy to understand how we collect, protect, and use your personal information, including Find friends, Groups, Show me, connecting TikTok and update emails.",
   alternates: {
     canonical: "/privacy",
   },
@@ -70,6 +70,23 @@ const sections: LegalSection[] = [
     "blocks": [
       {
         "p": "Group messages, voice notes and shared posts are stored so members can read them. Members see your Wano name and photo, never your phone number or email. Group admins see join requests, including how long the person has been on Wano and how many posts they have. Messages that our safety checks flag, and messages that are reported, may be reviewed by Wano staff."
+      }
+    ]
+  },
+  {
+    "title": "Connecting your TikTok account",
+    "blocks": [
+      {
+        "p": "Connecting TikTok is optional. It only happens when you choose to in the Wano app and sign in to TikTok yourself, on TikTok's own page. Wano never sees your TikTok password."
+      },
+      {
+        "ul": [
+          "**Verifying your account:** with your permission, TikTok tells us your TikTok username, an account ID, your display name and your follower, like and video counts. We show \"Verified on TikTok\" and your follower count on your Wano profile, and use your username to recognise your own TikTok watermark on videos you post on Wano. TikTok numbers are never added to your Wano numbers.",
+          "**Bringing over your posts (when this is available):** if you ask, TikTok prepares a one-time copy of the videos and photos you posted on TikTok, with your profile details, and makes it available to Wano. We only take posts you made yourself: never videos you liked, saved or shared, and never your messages, comments, followers or watch history. Each post brought over is marked \"First posted on TikTok\" with its original date. We delete TikTok's copy from our servers once your posts are brought over, and within 4 days at most.",
+          "We do not use your TikTok information for advertising, and we never sell it or share it with anyone else.",
+          "You can disconnect TikTok at any time in the app. We then delete your TikTok username, ID and counts from Wano. Posts you already brought over stay on Wano until you delete them.",
+          "TikTok's own use of your information is covered by TikTok's privacy policy."
+        ]
       }
     ]
   },
@@ -179,5 +196,5 @@ const sections: LegalSection[] = [
 ]
 
 export default function PrivacyPage() {
-  return <LegalPage title="Privacy Policy" updated="Last updated: December 17, 2026" intro={intro} sections={sections} />
+  return <LegalPage title="Privacy Policy" updated="Last updated: December 28, 2026" intro={intro} sections={sections} />
 }
