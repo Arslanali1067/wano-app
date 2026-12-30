@@ -28,7 +28,7 @@ const socialLinks = [
   { href: 'https://www.instagram.com/wanoapp/', label: 'Instagram' },
   { href: 'https://www.tiktok.com/@wanoapp1', label: 'TikTok' },
   { href: 'https://x.com/wanoapp', label: 'X (Twitter)' },
-  { href: 'https://www.youtube.com/@Wanoapp', label: 'YouTube' },
+  { href: 'https://www.youtube.com/@wano-app', label: 'YouTube' },
 ]
 
 const supportLinks = [

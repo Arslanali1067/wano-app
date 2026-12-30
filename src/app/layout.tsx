@@ -69,8 +69,8 @@ export const metadata: Metadata = {
     title: 'WANO — A Global Platform Rooted in Culture',
     description:
       'A short-form video platform connecting Africa, the Diaspora, and communities worldwide shaped by Afrocentric influence.',
-    site: '@Wano2025',
-    creator: '@Wano2025',
+    site: '@wanoapp',
+    creator: '@wanoapp',
     images: ['/images/og-wano.jpg'],
   },
   // Safari on iPhone shows a small "Open / Get" Wano bar at the top of the site.
@@ -92,8 +92,8 @@ export default function RootLayout({
     logo: `${SITE_URL}/images/wano-logo.png`,
     sameAs: [
       'https://www.instagram.com/wanoapp/',
-      'https://www.tiktok.com/@wanoapp6',
-      'https://x.com/Wano2025',
+      'https://www.tiktok.com/@wanoapp1',
+      'https://x.com/wanoapp',
       'https://www.youtube.com/@wano-app',
     ],
     description:

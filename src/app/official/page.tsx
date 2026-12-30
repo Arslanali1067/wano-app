@@ -61,9 +61,19 @@ export default function OfficialPage() {
         </ul>
 
         <h2 className={s.h2}>Social media</h2>
+        <p className={s.text}>Only these accounts are Wano. Copies with similar names are not us.</p>
         <ul className={s.text}>
           <li>
             Instagram: <a href="https://www.instagram.com/wanoapp/">@wanoapp</a>
+          </li>
+          <li>
+            TikTok: <a href="https://www.tiktok.com/@wanoapp1">@wanoapp1</a>
+          </li>
+          <li>
+            X: <a href="https://x.com/wanoapp">@wanoapp</a>
+          </li>
+          <li>
+            YouTube: <a href="https://www.youtube.com/@wano-app">@wano-app</a>
           </li>
         </ul>
 
