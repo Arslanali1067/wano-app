@@ -43,6 +43,7 @@ export default function ScamWarningPage() {
           <li>Wano <strong>never</strong> charges a fee to join, apply, register, be selected or work with us.</li>
           <li>Our only website is <strong>wanoafrica.com</strong>.</li>
           <li>We only email from addresses ending in <strong>@wanoafrica.com</strong>.</li>
+          <li>See the full list of <Link href="/official">Wano&apos;s official channels</Link>.</li>
           <li>The Wano app is free on <a href="https://play.google.com/store/apps/details?id=com.wano.app">Google Play</a> and the <a href="https://apps.apple.com/app/wano-app/id6753104927">App Store</a>.</li>
         </ul>
 

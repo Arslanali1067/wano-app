@@ -35,6 +35,7 @@ const STATIC_PATHS = [
   "/press",
   "/help",
   "/scam-warning",
+  "/official",
   "/help/delete-account",
   "/videos",
   "/tags",

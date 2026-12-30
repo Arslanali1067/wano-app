@@ -35,6 +35,7 @@ const supportLinks = [
   { href: '/community-guidelines', label: 'Community Guidelines' },
   { href: '/help', label: 'Help centre' },
   { href: '/scam-warning', label: 'Scam warning' },
+  { href: '/official', label: 'Official channels' },
   { href: '/tv/status', label: 'Film submission status' },
   { href: '/help/delete-account', label: 'Delete your account' },
   { href: '/contact', label: 'Contact Us' },
