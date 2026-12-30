@@ -233,8 +233,8 @@ export default function TvFaqSection() {
         {/* Support Callout */}
         <div className={`${styles.faqSupportCallout} ${styles.fadeIn} ${isVisible ? styles.visible : ''}`}>
           <span>Have an additional question or studio inquiry?</span>
-          <a href="mailto:tv@wanoafrica.com" className={styles.faqSupportEmail}>
-            tv@wanoafrica.com →
+          <a href="mailto:wanotv@wanoafrica.com" className={styles.faqSupportEmail}>
+            wanotv@wanoafrica.com →
           </a>
         </div>
       </div>
