@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import EasyAccessSection from '@/components/EasyAccessSection'
 import CTASection from '@/components/CTASection'
+import Link from 'next/link'
 
 export const metadata: Metadata = {
   title: 'Contact Us',
@@ -29,6 +30,10 @@ export default function ContactPage() {
           <p>
             Have a question, partnership idea, or creator inquiry? Reach out and we&apos;ll get
             back to you.
+          </p>
+          <p style={{ marginTop: 12 }}>
+            <strong>Wano never asks for money</strong> to join, apply or become an ambassador.{' '}
+            <Link href="/scam-warning">Read our scam warning</Link>.
           </p>
         </div>
       </section>

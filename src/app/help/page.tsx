@@ -27,6 +27,7 @@ const sections: { id: string; title: string; items: QA[] }[] = [
   },
   {
     id: 'creator-payments', title: 'Creator payments and partnerships', items: [
+      { q: 'Does Wano ever ask for a fee?', a: <p>Never. Wano doesn&apos;t charge anything to join, apply, register or become an ambassador. If someone asks you to pay in Wano&apos;s name, it&apos;s a scam: read our <Link href="/scam-warning">scam warning</Link>.</p> },
       { q: 'Does Wano pay me for joining or posting?', a: <p>No. Joining Wano, uploading content, or reaching a follower milestone does not automatically qualify you for payment. Build your presence through consistent original posts and genuine engagement with your audience on Wano.</p> },
       { q: 'How does Wano choose creators for paid partnerships?', a: <p>We consider creators with an established, active presence on Wano. We look at original content, consistency, authentic engagement, and suitability for a specific campaign. Selection also depends on available opportunities and budget. These criteria do not guarantee selection or future payment. Any paid collaboration is agreed separately before work begins.</p> },
       { q: 'Do I have to apply to start creating?', a: <p>No. Create a free account in the app to start posting. The <Link href="/creators#Download">creator enquiry form</Link> is for support and potential collaborations.</p> },
