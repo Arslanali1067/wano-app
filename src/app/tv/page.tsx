@@ -6,7 +6,7 @@ import { getTvTitles, runtimeLabel, WATCH_LINK } from '@/lib/tv'
 import PosterFan from './PosterFan'
 import styles from './TvCatalogue.module.css'
 
-export const revalidate = 3600
+export const revalidate = 300
 
 const DESCRIPTION =
   'Watch African films, documentaries and series free in the Wano app. Stories from Africa and the diaspora, with new titles added as they are selected. Filmmakers: submit your film.'
@@ -15,6 +15,8 @@ export const metadata: Metadata = {
   title: 'Wano TV | African films and series, free in the Wano app',
   description: DESCRIPTION,
   alternates: { canonical: '/tv' },
+  // How often the catalogue re-checks the Wano server (seconds); also lets a release script see the update.
+  other: { 'wano-tv-refresh': '300' },
   openGraph: {
     title: 'Wano TV | African films and series, free in the Wano app',
     description: DESCRIPTION,

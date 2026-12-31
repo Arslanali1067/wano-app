@@ -8,7 +8,7 @@ import { getTvTitles, runtimeLabel, WATCH_LINK } from '@/lib/tv'
 import { slugify } from '@/lib/seo'
 import styles from '../../TvCatalogue.module.css'
 
-export const revalidate = 3600
+export const revalidate = 300
 
 type Props = { params: { genre: string } }
 

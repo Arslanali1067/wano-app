@@ -1,5 +1,5 @@
 // Wano TV catalogue for the website, from the same list the app uses.
-// Pages re-check every hour; if the Wano server can't be reached the last
+// Pages re-check every 5 minutes (a premiere shows within minutes of going Live); if the Wano server can't be reached the last
 // saved copy (src/data/tvSnapshot.json) is shown instead of an empty page.
 import snapshot from '@/data/tvSnapshot.json'
 
@@ -40,7 +40,7 @@ function tidy(t: TvTitle): TvTitle {
 export async function getTvTitles(): Promise<TvTitle[]> {
   try {
     const r = await fetch(`${API}/api/v1/tv/titles?authenticated=false`, {
-      next: { revalidate: 3600 },
+      next: { revalidate: 300 },
       signal: AbortSignal.timeout(8000),
     })
     if (r.ok) {

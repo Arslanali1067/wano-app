@@ -14,7 +14,7 @@ const isoDate = (d?: string | null): string | undefined => {
   return isNaN(t.getTime()) ? undefined : t.toISOString()
 }
 
-export const revalidate = 3600
+export const revalidate = 300
 export const dynamicParams = true
 
 export async function generateStaticParams() {
