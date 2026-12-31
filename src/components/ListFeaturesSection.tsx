@@ -22,12 +22,12 @@ const features = [
     ],
   },
   {
-    title: 'Made for Us, By Us',
+    title: 'Where Africa and the diaspora meet',
     description: "Wano isn't just another video app—it's the first platform built to reflect Africa's true voice. We prioritize community over algorithms and culture over clicks. Here is how we do it:",
     foregroundImage: '/images/image1.webp',
     imageFirst: true,
     checkItems: [
-      "Every feature is rooted in our tribes, languages, and traditions.",
+      "Every feature is built around your culture, your language and your traditions.",
       "See what's trending in Lagos, Kigali, or your local neighborhood.",
       "Creative tools designed to celebrate our specific rhythms and styles.",
       "It's not about being perfect or going viral; it's about being seen, being real, and being proud.",

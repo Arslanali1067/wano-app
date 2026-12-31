@@ -73,10 +73,10 @@ export default function CTASection() {
           <div className={styles.ctaWrapper}>
             <div className={styles.ctaContent}>
               <div className={`${styles.ctaHeading} ${styles.fadeIn} ${isVisible ? styles.visible : ''}`}>
-                <h2>Join the Movement</h2>
+                <h2>Home, wherever you are</h2>
               </div>
               <div className={`${styles.ctaSubtitle} ${styles.fadeIn} ${isVisible ? styles.visible : ''}`} style={{ animationDelay: '0.1s' }}>
-                <p>Wano Is Us. From every city, tribe, and language—Wano is where Africa creates, connects, and shines. Don&apos;t miss the next big thing in culture and content.</p>
+                <p>From every city and every language, Wano is where Africa and the diaspora create, connect and shine. Don&apos;t miss the next big thing in culture and content.</p>
               </div>
               <form onSubmit={handleSubmit} className={`${styles.formBlock} ${styles.fadeIn} ${isVisible ? styles.visible : ''}`} style={{ animationDelay: '0.2s' }}>
                 <div className={styles.form}>
